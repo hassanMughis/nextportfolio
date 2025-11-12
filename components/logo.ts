@@ -2,9 +2,9 @@
 
 export const logos: string[] = [
     
-  "/figma.png",
+  "/figma.png",     
   
-  "/github.png",
+  "/Github.svg",
   
   "/Nextjs.png",
   
